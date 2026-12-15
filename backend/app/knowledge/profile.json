@@ -1,0 +1,215 @@
+
+{
+  "name": "Dayal Kumar Sarkar",
+
+  "professional_summary": "Software Developer with experience in frontend and full-stack application development, REST APIs, relational databases and multi-tenant SaaS applications.",
+
+  "professional_contact": {
+    "email": "dayalkumarsarkar11@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/dayal-sarkar/",
+    "github": "https://github.com/sarkar10-crypto",
+    "portfolio": "https://dayalkumarsarkar.vercel.app"
+  },
+
+  "skills": {
+    "frontend": [
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "backend": [
+      "Node.js",
+      "Strapi",
+      "REST APIs"
+    ],
+    "database": [
+      "PostgreSQL",
+      "Supabase"
+    ],
+    "ai_and_learning": [
+      "Python",
+      "FastAPI",
+      "Groq",
+      "Qdrant",
+      "Sentence Transformers",
+      "RAG"
+    ]
+  },
+
+  "projects": [
+    {
+      "id": "marinate360",
+      "name": "Marinate360",
+      "type": "professional",
+      "application_type": "Multi-Tenant Restaurant SaaS Platform",
+      "aliases": [
+        "Marinate360"
+      ],
+      "sources": [
+        "resume",
+        "profile"
+      ],
+      "description": "An integrated restaurant management platform supporting restaurant onboarding, POS, QR-based ordering, kitchen management and reservations.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "PostgreSQL"
+      ],
+      "features": [
+        "Multi-tenant restaurant management",
+        "Point of Sale system",
+        "QR-based dine-in ordering",
+        "Takeaway and delivery ordering",
+        "Kitchen Order Ticket management",
+        "Real-time order tracking",
+        "Restaurant reservations",
+        "Manager shift assignment",
+        "Thermal printer integration",
+        "Role-based access control"
+      ]
+    },
+    {
+      "id": "edutrax",
+      "name": "EduTrax",
+      "type": "professional",
+      "application_type": "School ERP and Learning Management System",
+      "aliases": [
+        "EduTrax"
+      ],
+      "sources": [
+        "resume",
+        "profile"
+      ],
+      "description": "An integrated school management platform that combines academic, administrative and learning workflows.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Strapi 5",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Student admission management",
+        "Attendance management",
+        "Fee collection and receipt generation",
+        "Academic management",
+        "Role-based dashboards",
+        "Parent and student access",
+        "HR management",
+        "Transport management"
+      ]
+    },
+    {
+      "id": "goxte",
+      "name": "GOXTE",
+      "type": "professional",
+      "application_type": "Social Media Marketing Platform",
+      "aliases": [
+        "GOXTE"
+      ],
+      "sources": [
+        "resume"
+      ],
+      "description": "A social media marketing platform."
+    },
+    {
+      "id": "personal-ai-assistant",
+      "name": "Ask DK",
+      "type": "personal",
+      "application_type": "RAG-based AI Application",
+      "status": "Under Development",
+      "aliases": [
+        "Ask DK",
+        "Personal AI Assistant",
+        "Dayal AI"
+      ],
+      "sources": [
+        "profile"
+      ],
+      "description": "A professional AI assistant that answers questions about Dayal's skills, experience, projects and professional background using retrieval-augmented generation.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Groq",
+        "Qdrant",
+        "Sentence Transformers",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Dynamic resume parsing",
+        "Structured information extraction",
+        "Vector embeddings",
+        "Semantic similarity search",
+        "Retrieval-augmented generation",
+        "Professional knowledge filtering",
+        "Structured project catalog",
+        "Deterministic project counting",
+        "Professional contact information retrieval",
+        "Current career status retrieval",
+        "Interactive AI chat interface"
+      ]
+    }
+  ],
+
+  "technical_architecture": [
+    {
+      "project_id": "marinate360",
+      "project": "Marinate360",
+      "architecture": [
+        "Shared database multi-tenant architecture",
+        "Restaurant-level tenant identification",
+        "PostgreSQL relational database",
+        "Supabase Realtime subscriptions",
+        "Order and KOT lifecycle management",
+        "Local thermal printing service"
+      ]
+    },
+    {
+      "project_id": "edutrax",
+      "project": "EduTrax",
+      "architecture": [
+        "Next.js frontend and Strapi 5 backend",
+        "Server-side API proxy",
+        "HttpOnly cookie-based authentication",
+        "Role-based access control",
+        "Server-side database aggregation"
+      ]
+    },
+    {
+      "project_id": "personal-ai-assistant",
+      "project": "Ask DK",
+      "architecture": [
+        "Next.js frontend",
+        "FastAPI backend",
+        "Groq LLM inference",
+        "Qdrant vector database",
+        "all-MiniLM-L6-v2 embedding model",
+        "384-dimensional embeddings",
+        "Cosine similarity search",
+        "Structure-based knowledge chunking",
+        "Deterministic UUID-based vector ingestion",
+        "Structured and semantic knowledge retrieval",
+        "Unique project identification",
+        "Programmatic project counting"
+      ]
+    }
+  ],
+
+  "career_status": {
+    "employment_status": "Currently not employed",
+    "previous_employment_end_date": "2026-09-30",
+    "open_to_work": true,
+    "availability": "Immediate",
+    "preferred_roles": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Software Development Engineer"
+    ],
+    "professional_summary": "Dayal is currently exploring new software development opportunities while actively improving his technical skills and developing personal projects."
+  }
+}
